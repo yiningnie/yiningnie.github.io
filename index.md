@@ -49,7 +49,7 @@ In reverse order of publication. Please see my CV for full citations.
 
 - Nie, Yining and Henrison Hsieh. 2026. Tagalog valency morphology and its neutralization.<br><i>Studia Linguistica</i> 80(3): e70036. DOI: [10.1111/stul.70036](https://doi.org/10.1111/stul.70036)
 
-- Martin, Fabienne, Yining Nie and Artemis Alexiadou. 2026. A prepositional cycle in French.<br><i>Isogloss: Open Journal of Romance Linguistics</i>. DOI: [10.5565/rev/isogloss.537](https://doi.org/10.5565/rev/isogloss.537)
+- Martin, Fabienne, Yining Nie and Artemis Alexiadou. 2026. A prepositional cycle in French.<br><i>Isogloss: Open Journal of Romance Linguistics</i> 12(2): 1-36. DOI: [10.5565/rev/isogloss.537](https://doi.org/10.5565/rev/isogloss.537)
 
 - Hein, Johannes, Imke Driemel, Fabienne Martin, Yining Nie and Artemis Alexiadou. 2025. Errors of multiple exponence in child English: A study of past tense formation.<br>
 <i>Morphology</i> 35(2): 143--183. DOI: [10.1007/s11525-024-09434-x](https://doi.org/10.1007/s11525-024-09434-x)
