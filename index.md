@@ -24,8 +24,8 @@ Presentations
 
 Papers
 
+- [Tagalog valency morphology and its neutralization](https://doi.org/10.1111/stul.70036). *Studia Linguistica* (with Henrison Hsieh).
 - [A prepositional cycle in French](https://doi.org/10.5565/rev/isogloss.537). *Isogloss* (with Fabienne Martin and Artemis Alexiadou).
-- [Tagalog valency morphology and its neutralization](/files/Nie-Hsieh-2025-STUL.pdf). To appear, *Studia Linguistica* (with Henrison Hsieh).
 - [Adjective ordering in Iu Mien](/files/Saelee-Nie-2024-SEALS.pdf). *Proceedings of SEALS 33* (with Low Saelee).
 - [Adjectives are not verbs in Iu Mien](https://doi.org/10.3765/plsa.v10i1.5890). *Proceedings of LSA 2025* (with Low Saelee).
 - [Errors of multiple exponence in child English: A study of past tense formation](https://doi.org/10.1007/s11525-024-09434-x). 
@@ -47,7 +47,7 @@ Papers
 
 In reverse order of publication. Please see my CV for full citations.
 
-- Nie, Yining and Henrison Hsieh. To appear. Tagalog valency morphology and its neutralization.<br><i>Studia Linguistica</i>. [[paper](/files/Nie-Hsieh-2025-STUL.pdf)]
+- Nie, Yining and Henrison Hsieh. 2026. Tagalog valency morphology and its neutralization.<br><i>Studia Linguistica</i> 80(3): e70036. DOI: [10.1111/stul.70036](https://doi.org/10.1111/stul.70036)
 
 - Martin, Fabienne, Yining Nie and Artemis Alexiadou. 2026. A prepositional cycle in French.<br><i>Isogloss: Open Journal of Romance Linguistics</i>. DOI: [10.5565/rev/isogloss.537](https://doi.org/10.5565/rev/isogloss.537)
 
